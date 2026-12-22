@@ -5,10 +5,11 @@ body{margin:0;background:var(--bg);color:var(--body);font:17px/1.65 -apple-syste
 a{color:var(--accent)}
 .wrap{max-width:860px;margin:0 auto;padding:0 20px}
 header.site{background:var(--card);border-bottom:1px solid var(--line)}
-header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 18px;min-height:60px;padding-top:10px;padding-bottom:10px}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px}
 .brand{font-weight:800;color:var(--ink);text-decoration:none;font-size:19px;letter-spacing:-.01em}
 .brand span{color:var(--accent)}
-nav a{color:var(--mute);text-decoration:none;margin-left:18px;font-size:15px}
+nav a{color:var(--mute);text-decoration:none;font-size:15px}
 nav a:hover{color:var(--ink)}
 main{padding:36px 0 56px}
 h1{color:var(--ink);font-size:clamp(28px,4.4vw,40px);line-height:1.15;letter-spacing:-.02em;margin:0 0 14px}
@@ -32,7 +33,8 @@ tr.pub td{background:#f3f7ff}
 footer{border-top:1px solid var(--line);background:var(--card);font-size:14px;color:var(--mute);padding:22px 0}
 footer p{margin:6px 0}
 @media(max-width:640px){
- nav a{margin-left:12px;font-size:14px}
+ nav{gap:4px 14px}
+ nav a{font-size:14px}
  table.stack{min-width:0}
  table.stack thead{display:none}
  table.stack tr{display:block;border-top:1px solid var(--line);padding:6px 0}
